@@ -1,0 +1,43 @@
+[package]
+name = "rs-ints2parquet"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies.rs-primitives2rbat]
+version = "0"
+default-features = false
+
+[dependencies.parquet]
+version = "56"
+default-features = false
+features = [
+	"arrow",
+	"base64",
+	"brotli",
+	"flate2-zlib-rs",
+	"lz4",
+	"simdutf8",
+	"snap",
+	"zstd",
+	"clap",
+]
+
+[dependencies.clap]
+version = "4"
+default-features = false
+features = [
+	"color",
+	"error-context",
+	"help",
+	"std",
+	"suggestions",
+	"usage",
+	"derive",
+]
+
+[dependencies.serde_json]
+version = "1"
+default-features = false
+features = [
+	"std",
+]
