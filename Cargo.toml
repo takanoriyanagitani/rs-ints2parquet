@@ -3,6 +3,13 @@ name = "rs-ints2parquet"
 version = "0.1.0"
 edition = "2024"
 
+license = "Apache-2.0"
+description = "Converts the integers to a parquet."
+repository = "https://github.com/takanoriyanagitani/rs-ints2parquet"
+homepage = "https://github.com/takanoriyanagitani/rs-ints2parquet"
+documentation = "https://docs.rs/rs-ints2parquet/latest"
+keywords = ["parquet", "conversion", "raw", "integer"]
+
 [dependencies.rs-primitives2rbat]
 version = "0"
 default-features = false
